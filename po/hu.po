@@ -21,12 +21,12 @@ msgstr ""
 
 #: data/wallpapers.metainfo.xml.in:10
 #, fuzzy
-msgid "Oculus Wallpapers"
+msgid "Orbylis Wallpapers"
 msgstr "elementary háttérképek"
 
 #: data/wallpapers.metainfo.xml.in:11
 #, fuzzy
-msgid "Curated wallpapers for Oculus Desktop"
+msgid "Curated wallpapers for Orbylis Desktop"
 msgstr "Az elementary OS hivatalos háttérképei"
 
 #: data/wallpapers.metainfo.xml.in:13

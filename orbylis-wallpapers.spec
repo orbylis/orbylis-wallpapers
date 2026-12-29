@@ -1,12 +1,12 @@
 
 %global debug_package %{nil}
-Name:           oculus-wallpapers
+Name:           orbylis-wallpapers
 Version:        27.0
 Release:        %autorelease -b 5
-Summary:        Wallpapers of Oculus Desktop
+Summary:        Wallpapers of Orbylis Desktop
 # Photographs under their authors' licenses, see LICENSE.md; the drawn Tokyo pair is GPL-3.0-or-later
 License:        CC-BY-SA-4.0 AND CC-BY-2.0 AND CC0-1.0 AND GPL-3.0-or-later AND LicenseRef-Fedora-Public-Domain AND LicenseRef-Unsplash AND LicenseRef-Pexels
-URL:            https://github.com/oculus-desktop/oculus-wallpapers
+URL:            https://github.com/orbylis/orbylis-wallpapers
 # This spec lives in the source repository; the archive is "git archive" of the released commit
 Source0:        %{name}-%{version}.tar.gz
 
@@ -21,11 +21,11 @@ BuildRequires:  git
 BuildRequires:  librsvg2-tools
 
 %description
-The wallpapers to choose from in Oculus Desktop, among them a day and a night
+The wallpapers to choose from in Orbylis Desktop, among them a day and a night
 picture for each theme.
 
 It originated at elementary OS (https://github.com/elementary/wallpapers) and
-is now maintained by Oculus Desktop.
+is now maintained by Orbylis Desktop.
 
 %prep
 %autosetup
@@ -55,15 +55,15 @@ is now maintained by Oculus Desktop.
 "%{_datadir}/backgrounds/Sunset by the Pier.jpg"
 "%{_datadir}/backgrounds/Tj Holowaychuk.jpg"
 "%{_datadir}/backgrounds/Viktor Forgacs.jpg"
-%{_datadir}/backgrounds/oculus-stained-glass-day.jpg
-%{_datadir}/backgrounds/oculus-stained-glass-night.jpg
-%{_datadir}/backgrounds/oculus-tokyo-day.jpg
-%{_datadir}/backgrounds/oculus-tokyo-night.jpg
-%{_datadir}/backgrounds/oculus-watson-day.jpg
-%{_datadir}/backgrounds/oculus-watson-night.jpg
+%{_datadir}/backgrounds/orbylis-stained-glass-day.jpg
+%{_datadir}/backgrounds/orbylis-stained-glass-night.jpg
+%{_datadir}/backgrounds/orbylis-tokyo-day.jpg
+%{_datadir}/backgrounds/orbylis-tokyo-night.jpg
+%{_datadir}/backgrounds/orbylis-watson-day.jpg
+%{_datadir}/backgrounds/orbylis-watson-night.jpg
 %{_datadir}/backgrounds/odin-dark.jpg
 %{_datadir}/backgrounds/odin.jpg
-%{_metainfodir}/io.elementary.wallpapers.metainfo.xml
+%{_metainfodir}/org.orbylis.wallpapers.metainfo.xml
 
 %changelog
 %autochangelog

@@ -2,7 +2,7 @@
 """Builds the wallpapers of the desktop's themes into backgrounds/.
 
 Four are photographs from Wikimedia Commons and two, for Tokyo, are drawn here. All six carry the
-Oculus Desktop wordmark in the bottom right corner, over a blurred shadow tuned to each picture.
+Orbylis Desktop wordmark in the bottom right corner, over a blurred shadow tuned to each picture.
 
     tools/compose.py SOURCES
 
@@ -33,28 +33,28 @@ COMMONS = "https://upload.wikimedia.org/wikipedia/commons/"
 # Shadow: (wide blur, its strength, strength of the tight halo, opacity). Busier and brighter
 # pictures need more of it.
 PHOTOS = {
-    "oculus-watson-day.jpg": {
+    "orbylis-watson-day.jpg": {
         "file": "cotswolds.jpg",
         "url": COMMONS + "1/14/Morning%2C_Cotswolds%2C_Gloucestershire_-_Flickr_-_Kumweni.jpg",
         "sha256": "df70389b686240d49a8f9798d83df82876bda1f014db4d63f0622458c0e98ad6",
         "artist": "Kumweni",
         "shadow": (24, 1.5, 1.3, 0.75),
     },
-    "oculus-watson-night.jpg": {
+    "orbylis-watson-night.jpg": {
         "file": "burrator.jpg",
         "url": COMMONS + "0/09/Stars_over_Burrator_%2828323217854%29.jpg",
         "sha256": "0deac1665dae0fe6c8c5d0017d3d3b0d3afeba614e862fdbfc577dacfbbc9385",
         "artist": "Stephen Steven Hodge",
         "shadow": (18, 0.8, 0.6, 0.45),
     },
-    "oculus-stained-glass-day.jpg": {
+    "orbylis-stained-glass-day.jpg": {
         "file": "laurel-creek.jpg",
         "url": COMMONS + "3/3f/Laurel_Creek%2C_October_20%2C_2020_--_Warren_Bielenberg%281%29_%2850516795882%29.jpg",
         "sha256": "5c9b117bdf6480184582a5ae5823e5b4f63534fea497bba95de490069f8e212a",
         "artist": "NPS / Warren Bielenberg",
         "shadow": (28, 2.2, 1.8, 0.85),
     },
-    "oculus-stained-glass-night.jpg": {
+    "orbylis-stained-glass-night.jpg": {
         "file": "blue-ridge.jpg",
         "url": COMMONS + "6/68/Sunrise_from_the_Blue_Ridge_%2824184576076%29.jpg",
         "sha256": "db245e1ed5b8b27d9f8816c3f1aed5ff1e84c8c624b66fb7b08bc699d35a3c72",
@@ -71,7 +71,7 @@ def rgb(color, alpha=1.0):
 
 
 # --- The wordmark -------------------------------------------------------------------------------
-# The mark's geometry and colours are those of packages/specs/oculus-release/gen-assets.py
+# The mark's geometry and colours are those of packages/specs/orbylis-release/gen-assets.py
 
 R0, R1, SWEEP, N = 112, 220, 150, 30
 RAMPS = [("#DCC8FC", "#8B5CF6", "#4F46E5"), ("#7BA3F8", "#3B6FE8", "#2B2FB5"), ("#A99BFA", "#6D5BF0", "#3F37C0")]
@@ -179,7 +179,7 @@ def to_image(surface):
 
 
 def wordmark():
-    """The mark and "oculus desktop" on one line, on a clear layer the size of the wallpaper."""
+    """The mark and "orbylis desktop" on one line, on a clear layer the size of the wallpaper."""
     surface = cairo.ImageSurface(cairo.FORMAT_ARGB32, WIDTH, HEIGHT)
     ctx = cairo.Context(surface)
     options = cairo.FontOptions()
@@ -194,7 +194,7 @@ def wordmark():
     ctx.scale(0.165, 0.165)
     mark(ctx)
     ctx.restore()
-    end = word(ctx, 1195, 788, "oculus", Pango.Weight.BOLD, "#F5F5F7", spacing=-0.8)
+    end = word(ctx, 1195, 788, "orbylis", Pango.Weight.BOLD, "#F5F5F7", spacing=-0.8)
     word(ctx, end + 11, 788, "desktop", Pango.Weight.LIGHT, "#9AA0AA")
     return to_image(surface)
 
@@ -444,7 +444,7 @@ def main():
         save(over_shadow(picture, layer, photo["shadow"]), backgrounds / name, photo["artist"])
 
     for style, shadow in TOKYO_SHADOW.items():
-        save(over_shadow(tokyo(style), layer, shadow), backgrounds / f"oculus-tokyo-{style}.jpg", "Oculus Desktop")
+        save(over_shadow(tokyo(style), layer, shadow), backgrounds / f"orbylis-tokyo-{style}.jpg", "Orbylis Desktop")
 
 
 if __name__ == "__main__":

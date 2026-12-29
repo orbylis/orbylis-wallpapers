@@ -1,5 +1,5 @@
 project(
-    'io.elementary.wallpapers',
+    'org.orbylis.wallpapers',
     version: '27.0'
 )
 

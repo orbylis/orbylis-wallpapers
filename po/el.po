@@ -21,11 +21,11 @@ msgstr ""
 
 #: data/wallpapers.metainfo.xml.in:10
 #, fuzzy
-msgid "Oculus Wallpapers"
+msgid "Orbylis Wallpapers"
 msgstr "Ταπετσαρίες elementary"
 
 #: data/wallpapers.metainfo.xml.in:11
-msgid "Curated wallpapers for Oculus Desktop"
+msgid "Curated wallpapers for Orbylis Desktop"
 msgstr ""
 
 #: data/wallpapers.metainfo.xml.in:13
