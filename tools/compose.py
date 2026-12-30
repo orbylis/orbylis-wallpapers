@@ -256,7 +256,7 @@ def wordmark():
     # The lockup is drawn in a 160 high box, its mark of radius 60 centred on (80, 80). A 16:10 screen zooms the
     # picture and loses 80 units at each side, so it ends well inside that, and it sits clear of the dock, which
     # covers the bottom 70 units or so
-    ctx.translate(1300, 718)
+    ctx.translate(1215, 718)
     ctx.scale(0.7, 0.7)
     ctx.save()
     ctx.translate(80, 80)
